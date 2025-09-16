@@ -1,0 +1,4 @@
+coloredlogs==15.0.1
+PyQt5==5.15.10
+PyQt5_sip==12.13.0
+pyserial==3.5
